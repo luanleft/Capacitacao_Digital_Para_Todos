@@ -1,191 +1,1918 @@
 <!doctype html>
 <html lang="pt-BR">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Capacitação Digital para Todos — Guia prático</title>
-  <meta name="description" content="Apostila em HTML: Capacitação Digital para Todos — uso do smartphone Android e internet no dia a dia." />
-  <link rel="stylesheet" href="style/styles.css" />
-</head>
-<body>
-  <header>
-    <div class="wrap">
-      <div class="topbar">
-        <div class="brand">
-          <div class="logo" aria-hidden="true">CD</div>
-          <div>
-            <h1>Capacitação Digital para Todos</h1>
-            <p>Guia prático (Android + Internet) — versão HTML</p>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Guia gratuito de Android e internet para iniciantes. Aprenda a enviar arquivos, reconhecer golpes no Pix e usar os serviços do gov.br. Projeto de extensão de Luan Magalhães em São João de Meriti."
+    />
+    <title>Capacitação Digital para Todos</title>
+    <link rel="icon" href="assets/marca.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style/styles.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="0"
+      height="0"
+      style="position: absolute"
+      aria-hidden="true"
+    >
+      <defs>
+        <symbol id="i-Moon" viewBox="0 0 24 24">
+          <path
+            d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
+          />
+        </symbol>
+        <symbol id="i-Sun" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v2" />
+          <path d="M12 20v2" />
+          <path d="m4.93 4.93 1.41 1.41" />
+          <path d="m17.66 17.66 1.41 1.41" />
+          <path d="M2 12h2" />
+          <path d="M20 12h2" />
+          <path d="m6.34 17.66-1.41 1.41" />
+          <path d="m19.07 4.93-1.41 1.41" />
+        </symbol>
+        <symbol id="i-Search" viewBox="0 0 24 24">
+          <path d="m21 21-4.34-4.34" />
+          <circle cx="11" cy="11" r="8" />
+        </symbol>
+        <symbol id="i-ArrowRight" viewBox="0 0 24 24">
+          <path d="M5 12h14" />
+          <path d="m12 5 7 7-7 7" />
+        </symbol>
+        <symbol id="i-ArrowUp" viewBox="0 0 24 24">
+          <path d="m5 12 7-7 7 7" />
+          <path d="M12 19V5" />
+        </symbol>
+        <symbol id="i-ArrowLeft" viewBox="0 0 24 24">
+          <path d="m12 19-7-7 7-7" />
+          <path d="M19 12H5" />
+        </symbol>
+        <symbol id="i-ChevronRight" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></symbol>
+        <symbol id="i-ChevronDown" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+        <symbol id="i-Menu" viewBox="0 0 24 24">
+          <path d="M4 5h16" />
+          <path d="M4 12h16" />
+          <path d="M4 19h16" />
+        </symbol>
+        <symbol id="i-X" viewBox="0 0 24 24">
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+        </symbol>
+        <symbol id="i-Check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol>
+        <symbol id="i-CheckCheck" viewBox="0 0 24 24">
+          <path d="M18 6 7 17l-5-5" />
+          <path d="m22 10-7.5 7.5L13 16" />
+        </symbol>
+        <symbol id="i-CircleCheck" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10" />
+          <path d="m9 12 2 2 4-4" />
+        </symbol>
+        <symbol id="i-Printer" viewBox="0 0 24 24">
+          <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+          <path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6" />
+          <rect x="6" y="14" width="12" height="8" rx="1" />
+        </symbol>
+        <symbol id="i-ZoomIn" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="8" />
+          <line x1="21" x2="16.65" y1="21" y2="16.65" />
+          <line x1="11" x2="11" y1="8" y2="14" />
+          <line x1="8" x2="14" y1="11" y2="11" />
+        </symbol>
+        <symbol id="i-Lightbulb" viewBox="0 0 24 24">
+          <path
+            d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"
+          />
+          <path d="M9 18h6" />
+          <path d="M10 22h4" />
+        </symbol>
+        <symbol id="i-ExternalLink" viewBox="0 0 24 24">
+          <path d="M15 3h6v6" />
+          <path d="M10 14 21 3" />
+          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+        </symbol>
+        <symbol id="i-BookOpen" viewBox="0 0 24 24">
+          <path d="M12 7v14" />
+          <path
+            d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"
+          />
+        </symbol>
+        <symbol id="i-GraduationCap" viewBox="0 0 24 24">
+          <path
+            d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"
+          />
+          <path d="M22 10v6" />
+          <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+        </symbol>
+        <symbol id="i-MessageSquareText" viewBox="0 0 24 24">
+          <path
+            d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"
+          />
+          <path d="M7 11h10" />
+          <path d="M7 15h6" />
+          <path d="M7 7h8" />
+        </symbol>
+        <symbol id="i-MapPin" viewBox="0 0 24 24">
+          <path
+            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+          />
+          <circle cx="12" cy="10" r="3" />
+        </symbol>
+        <symbol id="i-LockKeyhole" viewBox="0 0 24 24">
+          <circle cx="12" cy="16" r="1" />
+          <rect x="3" y="10" width="18" height="12" rx="2" />
+          <path d="M7 10V7a5 5 0 0 1 10 0v3" />
+        </symbol>
+        <symbol id="i-List" viewBox="0 0 24 24">
+          <path d="M3 5h.01" />
+          <path d="M3 12h.01" />
+          <path d="M3 19h.01" />
+          <path d="M8 5h13" />
+          <path d="M8 12h13" />
+          <path d="M8 19h13" />
+        </symbol>
+        <symbol id="i-BookOpenCheck" viewBox="0 0 24 24">
+          <path d="M12 21V7" />
+          <path d="m16 12 2 2 4-4" />
+          <path
+            d="M22 6V4a1 1 0 0 0-1-1h-5a4 4 0 0 0-4 4 4 4 0 0 0-4-4H3a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h6a3 3 0 0 1 3 3 3 3 0 0 1 3-3h6a1 1 0 0 0 1-1v-1.3"
+          />
+        </symbol>
+        <symbol id="i-CornerDownLeft" viewBox="0 0 24 24">
+          <path d="M20 4v7a4 4 0 0 1-4 4H4" />
+          <path d="m9 10-5 5 5 5" />
+        </symbol>
+        <symbol id="i-Accessibility" viewBox="0 0 24 24">
+          <circle cx="16" cy="4" r="1" />
+          <path d="m18 19 1-7-6 1" />
+          <path d="m5 8 3-3 5.5 3-2.36 3.5" />
+          <path d="M4.24 14.5a5 5 0 0 0 6.88 6" />
+          <path d="M13.76 17.5a5 5 0 0 0-6.88-6" />
+        </symbol>
+        <symbol id="i-MonitorSmartphone" viewBox="0 0 24 24">
+          <path d="M18 8V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h8" />
+          <path d="M10 19v-3.96 3.15" />
+          <path d="M7 19h5" />
+          <rect width="6" height="10" x="16" y="12" rx="2" />
+        </symbol>
+        <symbol viewBox="0 0 80 80" id="ic-android">
+          <g transform="rotate(-12 42 40)">
+            <rect x="20" y="10" width="39" height="62" rx="8" fill="#3266ed" />
+            <rect x="24" y="15" width="31" height="49" rx="4" fill="#f6fbff" />
+            <path d="M34 16h11M37 68h5" />
+            <path d="m32 41 4 5 10-12" fill="none" stroke="#3266ed" stroke-width="4" />
+          </g>
+          <path d="M64 12l3-7m2 14 8-3M9 51l-6 2" fill="none" />
+        </symbol>
+        <symbol viewBox="0 0 80 80" id="ic-navegacao">
+          <ellipse cx="39" cy="43" rx="29" ry="28" fill="#6ecdaa" />
+          <circle cx="39" cy="40" r="28" fill="#fffcf3" />
+          <path d="M39 16v4m0 41v4M15 40h4m40 0h4" fill="none" />
+          <path d="m54 23-9 22-21 11 9-23Z" fill="#32ae88" />
+          <path d="m33 33 12 12-21 11Z" fill="#ff9f5a" />
+          <circle cx="39" cy="39" r="2.6" fill="white" />
+          <path d="M67 5v10m-5-5h10M9 59v9m-4-4h8" fill="none" />
+        </symbol>
+        <symbol viewBox="0 0 80 80" id="ic-comunicacao">
+          <path d="M53 33c12-1 21 6 21 17 0 5-2 8-6 11l3 10-13-6C42 67 33 60 33 49" fill="#ff8466" />
+          <path d="M9 32C9 17 22 10 35 10s25 9 25 22-12 22-28 21l-17 8 2-14c-5-3-8-9-8-15Z" fill="#fffdf6" />
+          <path d="M24 32h.2m10 0h.2m10 0h.2" stroke-width="6" stroke-linecap="round" />
+          <path d="M66 20l5-7m0 12 6-2" fill="none" />
+        </symbol>
+        <symbol viewBox="0 0 80 80" id="ic-organizacao">
+          <path d="M10 22q1-5 6-5h16l6 7h25q6 0 6 6l-1 28a7 7 0 0 1-7 6H15q-6 0-6-6Z" fill="#ed9950" />
+          <path d="m20 32 32-16 10 25-41 8Z" fill="#fffcf2" />
+          <path d="M10 59c0-1 4-22 4-22q1-4 5-4h51q5 0 4 6l-4 20q-1 5-7 5H15q-5 0-5-5Z" fill="#ffce46" />
+          <path d="M31 14 29 8m10 6 3-9" fill="none" />
+        </symbol>
+        <symbol viewBox="0 0 80 80" id="ic-seguranca">
+          <path d="M40 8c6 6 16 10 26 12v18q-1 23-26 35-25-12-26-35V20Q31 16 40 8Z" fill="#aa92f7" />
+          <path d="M32 37v-4a8 8 0 0 1 16 0v4" fill="none" />
+          <rect x="27" y="36" width="26" height="19" rx="4" fill="#fffcf5" />
+          <path d="M40 43v5M7 12v8m-4-4h8m60 35v8m-4-4h8" fill="none" />
+        </symbol>
+        <symbol viewBox="0 0 80 80" id="ic-servicos">
+          <path d="M11 32h58L40 12Z" fill="#74c4ee" />
+          <path d="M16 32v28h8V32m12 0v28h8V32m12 0v28h8V32" fill="#fff" />
+          <path d="M12 60h56v5H12zm-5 5h66v5H7z" fill="#74c4ee" />
+          <circle cx="40" cy="24" r="3" fill="white" />
+          <path d="M66 8v10m-5-5h10" fill="none" />
+        </symbol>
+      </defs>
+    </svg>
+    <a href="#conteudo" class="skip">Pular para o conteúdo</a>
+    <header class="bar">
+      <div class="navwrap wrap">
+        <a class="logo" href="#topo" aria-label="Guia Digital, página inicial"
+          ><img src="assets/marca.svg" width="44" height="42" alt="" />Guia<span>Digital</span></a
+        >
+        <nav aria-label="Principal" id="menu">
+          <a href="#topo">Início</a><a href="#temas">Temas do guia</a><a href="#glossario">Glossário</a
+          ><a href="#introducao">Sobre o projeto</a>
+        </nav>
+        <div class="tools needs-js">
+          <div class="size" role="group" aria-label="Tamanho do texto">
+            <button type="button" aria-label="Diminuir texto" title="Diminuir texto" id="smaller">A−</button>
+            <button type="button" aria-label="Aumentar texto" title="Aumentar texto" id="larger">A+</button>
+          </div>
+          <button type="button" id="toggleTheme" aria-label="Ativar tema escuro" title="Ativar tema escuro">
+            <svg class="icon" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-Moon" /></svg
+            ><svg class="icon" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-Sun" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            class="hamb"
+            id="openmenu"
+            aria-expanded="false"
+            aria-controls="menu"
+            aria-label="Menu"
+          >
+            <svg class="icon" width="26" height="26" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-Menu" /></svg
+            ><svg class="icon" width="26" height="26" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-X" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="conteudo" tabindex="-1">
+      <div data-view id="topo">
+        <div class="hero">
+          <div class="wrap split">
+            <div class="intro">
+              <p class="eyebrow">
+                <svg class="icon" width="19" height="19" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-BookOpen" />
+                </svg>
+                Guia prático para iniciantes
+              </p>
+              <h1 tabindex="-1">
+                Capacitação Digital <br /><span
+                  >para Todos<svg viewBox="0 0 348 18" aria-hidden="true" preserveAspectRatio="none">
+                    <path
+                      fill="#FFB926"
+                      d="M5 12C78 1 206-3 324 6c22 2 31 7 14 7C210 6 97 8 12 17c-8 1-16-3-7-5Z"
+                    /></svg
+                ></span>
+              </h1>
+              <p class="mission">
+                Aprenda a usar o celular e a internet com mais segurança, passo a passo e no seu ritmo.
+              </p>
+              <div class="finder needs-js">
+                <form role="search" id="guideSearch">
+                  <svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-Search" /></svg
+                  ><input
+                    id="searchInput"
+                    placeholder="Buscar no guia"
+                    aria-label="Buscar no guia"
+                    type="search"
+                    autocomplete="off"
+                    maxlength="100"
+                    aria-controls="matches"
+                  /><button class="primary" type="submit">Buscar</button>
+                </form>
+                <div class="results" id="matches" hidden>
+                  <div class="resultbar">
+                    <span id="total" role="status"></span
+                    ><button id="hideResults" aria-label="Fechar resultados" type="button">
+                      <svg class="icon" width="19" height="19" aria-hidden="true" viewBox="0 0 24 24">
+                        <use href="#i-X" />
+                      </svg>
+                    </button>
+                  </div>
+                  <div id="found"></div>
+                </div>
+              </div>
+              <div class="shortcuts">
+                <span>Atalhos</span><a href="#whatsapp">WhatsApp</a><a href="#pix">Pix</a
+                ><a href="#senhas">Senhas</a><a href="#carteira">gov.br</a>
+              </div>
+            </div>
+            <div class="heroart">
+              <img
+                src="assets/capa.webp"
+                width="1536"
+                height="1024"
+                alt="Uma mulher aprende a usar o celular com um jovem ao seu lado."
+              />
+            </div>
           </div>
         </div>
-
-        <div class="actions">
-          <label class="search" aria-label="Buscar seção">
-            <span aria-hidden="true">🔎</span>
-            <input id="searchInput" type="search" placeholder="Buscar no guia (ex: segurança, pastas, WhatsApp)"/>
-          </label>
-          <button id="toggleTheme" class="btn" type="button" aria-label="Alternar tema">🌗 Tema</button>
-          <a class="btn" href="#introducao" aria-label="Ir ao início">⬆ Início</a>
+        <section class="wrap topics" id="temas" aria-labelledby="temastitulo">
+          <div class="topline">
+            <h2 tabindex="-1" id="temastitulo">Explore os temas</h2>
+            <div class="progress needs-js">
+              <span id="progressText"></span
+              ><progress value="0" max="6" aria-label="Temas concluídos"></progress>
+            </div>
+          </div>
+          <div class="grid">
+            <a id="card-android" class="topic t0" href="#android"
+              ><div class="cardline">
+                <svg class="art" aria-hidden="true" viewBox="0 0 80 80"><use href="#ic-android" /></svg
+                ><span class="go"
+                  ><svg class="icon" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-ArrowRight" /></svg></span
+                ><span class="done" hidden
+                  ><svg class="icon" width="18" height="18" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-CircleCheck" />
+                  </svg>
+                  Concluído</span
+                >
+              </div>
+              <h3>Primeiros passos</h3>
+              <p>Conheça o Android e encontre os aplicativos do seu celular.</p></a
+            >
+            <a id="card-navegacao" class="topic t1" href="#navegacao"
+              ><div class="cardline">
+                <svg class="art" aria-hidden="true" viewBox="0 0 80 80"><use href="#ic-navegacao" /></svg
+                ><span class="go"
+                  ><svg class="icon" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-ArrowRight" /></svg></span
+                ><span class="done" hidden
+                  ><svg class="icon" width="18" height="18" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-CircleCheck" />
+                  </svg>
+                  Concluído</span
+                >
+              </div>
+              <h3>Navegação e internet</h3>
+              <p>Aprenda os gestos da tela e faça buscas no Google.</p></a
+            >
+            <a id="card-comunicacao" class="topic t2" href="#comunicacao"
+              ><div class="cardline">
+                <svg class="art" aria-hidden="true" viewBox="0 0 80 80"><use href="#ic-comunicacao" /></svg
+                ><span class="go"
+                  ><svg class="icon" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-ArrowRight" /></svg></span
+                ><span class="done" hidden
+                  ><svg class="icon" width="18" height="18" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-CircleCheck" />
+                  </svg>
+                  Concluído</span
+                >
+              </div>
+              <h3>WhatsApp e e-mail</h3>
+              <p>Envie mensagens, fotos e documentos pelo celular.</p></a
+            >
+            <a id="card-organizacao" class="topic t3" href="#organizacao"
+              ><div class="cardline">
+                <svg class="art" aria-hidden="true" viewBox="0 0 80 80"><use href="#ic-organizacao" /></svg
+                ><span class="go"
+                  ><svg class="icon" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-ArrowRight" /></svg></span
+                ><span class="done" hidden
+                  ><svg class="icon" width="18" height="18" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-CircleCheck" />
+                  </svg>
+                  Concluído</span
+                >
+              </div>
+              <h3>Arquivos e pastas</h3>
+              <p>Encontre downloads, organize fotos e guarde documentos.</p></a
+            >
+            <a id="card-seguranca" class="topic t4" href="#seguranca"
+              ><div class="cardline">
+                <svg class="art" aria-hidden="true" viewBox="0 0 80 80"><use href="#ic-seguranca" /></svg
+                ><span class="go"
+                  ><svg class="icon" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-ArrowRight" /></svg></span
+                ><span class="done" hidden
+                  ><svg class="icon" width="18" height="18" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-CircleCheck" />
+                  </svg>
+                  Concluído</span
+                >
+              </div>
+              <h3>Segurança digital</h3>
+              <p>Proteja suas senhas e reconheça golpes no WhatsApp e no Pix.</p></a
+            >
+            <a id="card-servicos" class="topic t5" href="#servicos"
+              ><div class="cardline">
+                <svg class="art" aria-hidden="true" viewBox="0 0 80 80"><use href="#ic-servicos" /></svg
+                ><span class="go"
+                  ><svg class="icon" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-ArrowRight" /></svg></span
+                ><span class="done" hidden
+                  ><svg class="icon" width="18" height="18" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-CircleCheck" />
+                  </svg>
+                  Concluído</span
+                >
+              </div>
+              <h3>Serviços digitais</h3>
+              <p>Acesse o gov.br, a Carteira de Trabalho e o Meu SUS Digital.</p></a
+            >
+          </div>
+        </section>
+        <div class="wrap extra">
+          <a href="#glossario"
+            ><svg class="icon" width="30" height="30" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-BookOpen" />
+            </svg>
+            <div>
+              <h2>Encontrou uma palavra nova?</h2>
+              <p>Consulte o glossário de termos digitais.</p>
+            </div>
+            <svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-ArrowRight" /></svg
+          ></a>
         </div>
       </div>
 
-      <nav class="nav" aria-label="Navegação por seções">
-        <a class="chip" href="#introducao">1. Introdução</a>
-        <a class="chip" href="#objetivos">2. Objetivos</a>
-        <a class="chip" href="#android">3. Android</a>
-        <a class="chip" href="#navegacao">4. Navegação</a>
-        <a class="chip" href="#comunicacao">5. Comunicação</a>
-        <a class="chip" href="#organizacao">6. Organização</a>
-        <a class="chip" href="#seguranca">7. Segurança</a>
-        <a class="chip" href="#servicos">8. Serviços úteis</a>
-        <a class="chip" href="#ods">9. ODS</a>
-        <a class="chip" href="#evidencias">10. Evidências</a>
-        <a class="chip" href="#conclusao">11. Considerações</a>
-        <a class="chip" href="#glossario">12. Glossário</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <div class="wrap">
-      <div class="hero" id="topo">
-        <h2>Capacitação Digital para Todos</h2>
-        <p>Material educacional para uso do smartphone (Android) e da internet no dia a dia, com foco em <b>organização digital</b> e <b>segurança digital</b>.</p>
-
-        <div class="meta">
-          <span class="pill"><b>Autor:</b> Luan Magalhães</span>
-          <span class="pill"><b>Curso:</b> Análise e Desenvolvimento de Sistemas</span>
-          <span class="pill"><b>Local:</b> São João de Meriti – RJ</span>
-          <span class="pill"><b>Ano:</b> 2026</span>
+      <article data-view id="android" class="lesson t0 wrap" aria-labelledby="title-android">
+        <div class="toolrow">
+          <a class="backlink" href="#temas"
+            ><svg class="icon" width="19" height="19" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-ArrowLeft" />
+            </svg>
+            Todos os temas</a
+          ><button type="button" class="print plain needs-js">
+            <svg class="icon" width="19" height="19" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-Printer" />
+            </svg>
+            Imprimir
+          </button>
         </div>
-
-      <section id="introducao" data-title="Introdução">
-        <h3>1. Introdução</h3>
-        <p>A capacitação digital é um processo fundamental para promover inclusão social e autonomia no uso da tecnologia. Apesar do uso massivo de smartphones, muitas pessoas ainda encontram dificuldades para usar recursos essenciais de forma organizada e segura.</p>
-        <p>Este guia foi criado para apoiar usuários <i><b>iniciantes</b></i> e <i><b>intermediários</b></i> no uso do sistema Android de maneira prática, acessível e responsável.</p>
-      </section>
-
-      <section id="objetivos" data-title="Objetivos">
-        <h3>2. Objetivos da Capacitação</h3>
-        <ul>
-          <li>Promover autonomia no uso do smartphone Android.</li>
-          <li>Ensinar práticas básicas de organização digital (pastas, downloads, fotos e arquivos).</li>
-          <li>Orientar sobre comunicação digital eficiente (WhatsApp e e-mail).</li>
-          <li>Apresentar noções essenciais de segurança digital e prevenção de golpes.</li>
-        </ul>
-      </section>
-
-      <section id="android" data-title="Android">
-        <h3>3. Conhecendo o Sistema Android</h3>
-        <p>O Android é um sistema operacional desenvolvido pelo Google e utilizado em grande parte dos smartphones no Brasil. Ele permite instalar aplicativos, organizar arquivos, acessar a internet e configurar opções de segurança.</p>
-        <div class="callout"><b>Exemplo:</b></div>
-        <div class="container"><img src="assets/inicial-image.jpg" alt="Tela inicial do Android com ícones principais"></div>
-      </section>
-
-      <section id="navegacao" data-title="Navegação e Interface">
-        <h3>4. Navegação e Interface</h3>
-        <p>A interface do Android é composta por elementos como tela inicial, barra de status e botões de navegação. Os botões mais comuns são <b>Voltar</b>, <b>Início (Home)</b> e <b>Aplicativos Recentes</b>.</p>
-        <p>O painel de notificações pode ser acessado deslizando o dedo de cima para baixo na tela.</p>
-        <div class="callout"><b>Exemplo:</b></div>
-        <div class="container"><img src="assets/navegation-image.png" alt="Botões de navegação e painel de notificações do Android."></div>
-        <div class="note">
-          <b>Dica rápida:</b> Se o celular estiver com botões “dentro da tela”, isso é normal. Em alguns modelos, a navegação é por gestos (arrastar para cima/para o lado).
+        <div class="lessonHead">
+          <svg class="art" aria-hidden="true" viewBox="0 0 80 80"><use href="#ic-android" /></svg>
+          <div>
+            <span class="overline">Tema 1 de 6</span>
+            <h1 tabindex="-1" id="title-android">Primeiros passos</h1>
+          </div>
         </div>
-      </section>
-
-      <section id="comunicacao" data-title="Comunicação Digital">
-        <h3>5. Comunicação Digital</h3>
-        <p>A comunicação digital facilita o contato com familiares e amigos e também ajuda em atividades do trabalho e estudos.</p>
-        <ul>
-          <li><b>WhatsApp:</b> mensagens, áudios, fotos, vídeos, chamadas e grupos.</li>
-          <li><b>Gmail (e-mail):</b> comunicação mais formal e envio de documentos/anexos.</li>
-        </ul>
-        <div class="callout"><b>Exemplo:</b></div>
-        <div class="container"><img src="assets/inicial-screen-whatsapp.webp" alt="Tela do WhatsApp (conversas) e botão de anexar."></div>
-      </section>
-
-      <section id="organizacao" data-title="Organização Digital">
-        <h3>6. Organização Digital</h3>
-        <p>Organização digital é essencial para encontrar arquivos rapidamente e manter o celular funcionando melhor.</p>
-        <ul>
-          <li>Use o app <b>Arquivos</b> para ver <b>Downloads</b>, <b>Documentos</b>, <b>Imagens</b> e <b>Vídeos</b>.</li>
-          <li>Crie pastas por tema: “Documentos”, “Trabalho”, “Família”, “Comprovantes”.</li>
-          <li>Apague o que não usa (especialmente arquivos duplicados e vídeos grandes).</li>
-        </ul>
-        <div class="callout"><b>Exemplo:</b></div>
-        <div class="container"><img src="assets/download-pasts.avif" alt=""></div>
-        <div class="note">
-          <b>Dica:</b> Se você recebe documentos no WhatsApp, eles podem ficar em <span class="kbd">WhatsApp/Media/WhatsApp Documents</span> dentro do armazenamento do aparelho.
+        <p class="lead">
+          O Android é o sistema que faz o celular funcionar. Ele organiza a tela, abre os aplicativos e
+          permite ajustar o aparelho do seu jeito.
+        </p>
+        <div class="columns">
+          <div class="reading">
+            <section id="abrir-app" class="howto" data-search="Como abrir um aplicativo" tabindex="-1">
+              <h2>Como abrir um aplicativo</h2>
+              <ol>
+                <li>Desbloqueie o celular. A primeira tela que aparece é a tela inicial.</li>
+                <li>
+                  Procure o desenho da câmera. Se não o encontrar, deslize o dedo de baixo para cima para ver
+                  os aplicativos.
+                </li>
+                <li>
+                  Toque uma vez em Câmera. Para voltar à tela inicial, use o botão do meio ou deslize para
+                  cima a partir da borda inferior.
+                </li>
+              </ol>
+              <aside class="tip">
+                <svg class="icon" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-Lightbulb" />
+                </svg>
+                <p>
+                  Alguns aparelhos mostram todos os aplicativos na tela inicial. Deslize para os lados para
+                  ver as outras páginas.
+                </p>
+              </aside>
+            </section>
+            <section id="letras" class="howto" data-search="Como aumentar as letras" tabindex="-1">
+              <h2>Como aumentar as letras</h2>
+              <ol>
+                <li>Abra Configurações, o aplicativo com o desenho de uma engrenagem.</li>
+                <li>Use a busca das configurações para procurar “tamanho da fonte”.</li>
+                <li>Abra o resultado e arraste o controle até conseguir ler com conforto.</li>
+              </ol>
+              <aside class="tip">
+                <svg class="icon" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-Lightbulb" />
+                </svg>
+                <p>Para aumentar apenas o texto deste guia, use o botão A+ no alto da página.</p>
+              </aside>
+            </section>
+            <section id="wifi" class="howto" data-search="Como entrar em uma rede Wi-Fi" tabindex="-1">
+              <h2>Como entrar em uma rede Wi-Fi</h2>
+              <ol>
+                <li>
+                  Deslize o dedo do alto da tela para baixo e mantenha pressionado o símbolo de internet ou
+                  Wi-Fi.
+                </li>
+                <li>
+                  Escolha a rede que você conhece. Se estiver em dúvida, confirme o nome com o responsável
+                  pelo local.
+                </li>
+                <li>Digite a senha da rede e toque em Conectar.</li>
+              </ol>
+              <aside class="tip">
+                <svg class="icon" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-Lightbulb" />
+                </svg>
+                <p>Ao acessar o banco, prefira uma rede de confiança ou os dados móveis do seu aparelho.</p>
+              </aside>
+            </section>
+            <div class="quiz needs-js" data-answer="1">
+              <span class="overline">Teste o que aprendeu</span>
+              <h2 id="q-android">O que você usa para mudar o tamanho das letras do celular?</h2>
+              <div role="group" aria-labelledby="q-android">
+                <button class="choice" type="button" aria-pressed="false">
+                  A câmera<svg class="icon" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-CircleCheck" />
+                  </svg></button
+                ><button class="choice" type="button" aria-pressed="false">
+                  As configurações<svg
+                    class="icon"
+                    width="22"
+                    height="22"
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                  >
+                    <use href="#i-CircleCheck" />
+                  </svg></button
+                ><button class="choice" type="button" aria-pressed="false">
+                  A galeria de fotos<svg
+                    class="icon"
+                    width="22"
+                    height="22"
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                  >
+                    <use href="#i-CircleCheck" />
+                  </svg>
+                </button>
+              </div>
+              <div
+                class="reply"
+                role="status"
+                data-reason="Nas configurações, procure “tamanho da fonte” e ajuste o controle."
+              ></div>
+            </div>
+            <div class="sources">
+              <h3>Para saber mais</h3>
+              <a
+                href="https://support.google.com/android/answer/9079644?hl=pt-BR"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Ajuda do Android<svg
+                  class="icon"
+                  width="15"
+                  height="15"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                >
+                  <use href="#i-ExternalLink" /></svg></a
+              ><a href="https://cartilha.cert.br/dicas-rapidas/" target="_blank" rel="noopener noreferrer"
+                >CERT.br, Dicas rápidas<svg
+                  class="icon"
+                  width="15"
+                  height="15"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                >
+                  <use href="#i-ExternalLink" /></svg
+              ></a>
+            </div>
+          </div>
+          <aside class="visual">
+            <figure>
+              <a
+                href="assets/inicial-image.jpg"
+                class="zoom"
+                aria-label="Ampliar imagem. Celular Android com a lista de aplicativos aberta."
+                ><img
+                  src="assets/inicial-image.jpg"
+                  loading="lazy"
+                  alt="Celular Android com a lista de aplicativos aberta."
+                /><span
+                  ><svg class="icon" width="18" height="18" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-ZoomIn" />
+                  </svg>
+                  Ampliar</span
+                ></a
+              >
+              <figcaption>
+                Os desenhos dos aplicativos são chamados de ícones. Toque em um deles para abrir o aplicativo.
+              </figcaption>
+            </figure>
+          </aside>
         </div>
-      </section>
-
-      <section id="seguranca" data-title="Segurança Digital">
-        <h3>7. Segurança Digital</h3>
-        <p>Segurança digital protege o usuário contra golpes, invasões e perda de dados. Pequenas ações reduzem muito os riscos.</p>
-        <ul>
-          <li>Use <b>senhas fortes</b> e diferentes para cada serviço.</li>
-          <li>Ative <b>biometria</b> e/ou PIN na tela de bloqueio.</li>
-          <li>Evite clicar em <b>links suspeitos</b> recebidos por mensagens.</li>
-          <li>Mantenha o sistema e apps <b>atualizados</b>.</li>
-          <li>Revise <b>permissões</b> (câmera, localização, contatos) e permita só o necessário.</li>
-        </ul>
-        <div class="callout"><b>Exemplo:</b></div>
-        <div class="container"><img src="assets/permission-guide-image.png" alt="Tela de permissões de aplicativos e configuração de bloqueio"></div>
-
-        <div class="note">
-          <b>Sinal clássico de golpe:</b> urgência (“faça agora”), prêmio fácil (“você ganhou”), pedido de código (“me manda o SMS”), link encurtado ou remetente desconhecido.
+        <div class="lessonFoot">
+          <button class="mark primary needs-js" type="button" aria-pressed="false">
+            <svg class="icon" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-Check" /></svg
+            ><span>Marcar como concluído</span>
+          </button>
+          <a class="next" href="#navegacao"
+            >Próximo tema
+            <svg class="icon" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-ArrowRight" /></svg
+          ></a>
         </div>
-      </section>
+      </article>
 
-      <section id="servicos" data-title="Serviços Digitais Úteis">
-        <h3>8. Serviços Digitais Úteis</h3>
-        <p>Vários serviços do cotidiano estão disponíveis digitalmente, facilitando resolver coisas sem deslocamento.</p>
-        <ul>
-          <li><b>gov.br:</b> acesso a serviços e documentos digitais.</li>
-          <li><b>PIX:</b> pagamentos e transferências (use sempre com atenção a golpes).</li>
-          <li><b>Saúde e utilidades:</b> apps públicos e privados (variam por região).</li>
-        </ul>
-        <div class="callout"><b>Exemplo:</b></div>
-        <div class="container"><img src="assets/inicial-screen-gov.jpg" alt="Tela inicial do gov.br e página de login"></div>
-      </section>
-
-      <section id="ods" data-title="ODS">
-        <h3>9. Relação com o ODS</h3>
-        <p>Este projeto está alinhado ao <b>ODS 4 – Educação de Qualidade</b>, pois promove acesso ao conhecimento e desenvolvimento de competências digitais. Ao capacitar usuários para o uso da tecnologia, contribui-se para redução de barreiras de acesso e para inclusão social.</p>
-      </section>
-
-      <section id="evidencias" data-title="Evidências">
-        <h3>10. Evidências da Capacitação</h3>
-        <p>Como forma de comprovação da aplicação da capacitação, podem ser utilizados depoimentos em áudio (2 a 5 minutos) de participantes relatando experiências e aprendizados após contato com o material.</p>
-        <div class="note"> <b>Feedback através do QR Code:</b></div>
-        <div class="container"><img src="assets/qrcode.png" alt="Imagem de apresentação do QRCODE"></div>
-
-      </section>
-
-      <section id="conclusao" data-title="Considerações Finais">
-        <h3>11. Considerações Finais</h3>
-        <p>Mesmo em aplicações simples e em pequena escala, é possível gerar impacto positivo na autonomia digital dos usuários. O planejamento do conteúdo e a organização em etapas tornam o aprendizado mais acessível e relevante, reforçando a importância da inclusão digital na sociedade.</p>
-      </section>
-
-      <section id="glossario" data-title="Glossário">
-        <h3>12. Glossário</h3>
-        <ul>
-          <li><b>Android:</b> sistema operacional para dispositivos móveis.</li>
-          <li><b>Aplicativo (App):</b> programa instalado no celular.</li>
-          <li><b>Backup:</b> cópia de segurança de arquivos.</li>
-          <li><b>Wi-Fi:</b> conexão de internet sem fio.</li>
-          <li><b>Phishing:</b> tentativa de golpe para roubo de informações por links/mensagens.</li>
-        </ul>
-
-        <div class="footer">
-          <p><b>Capacitação Digital para Todos</b> — versão HTML. Você pode imprimir pelo navegador (<span class="kbd">Ctrl</span> + <span class="kbd">P</span>) ou abrir offline salvando a pasta.</p>
+      <article data-view id="navegacao" class="lesson t1 wrap" aria-labelledby="title-navegacao">
+        <div class="toolrow">
+          <a class="backlink" href="#temas"
+            ><svg class="icon" width="19" height="19" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-ArrowLeft" />
+            </svg>
+            Todos os temas</a
+          ><button type="button" class="print plain needs-js">
+            <svg class="icon" width="19" height="19" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-Printer" />
+            </svg>
+            Imprimir
+          </button>
         </div>
-      </section>
-    </div>
-  </main>
+        <div class="lessonHead">
+          <svg class="art" aria-hidden="true" viewBox="0 0 80 80"><use href="#ic-navegacao" /></svg>
+          <div>
+            <span class="overline">Tema 2 de 6</span>
+            <h1 tabindex="-1" id="title-navegacao">Navegação e internet</h1>
+          </div>
+        </div>
+        <p class="lead">
+          Aprenda a voltar para a tela anterior, trocar de aplicativo e conferir se uma informação ainda vale.
+        </p>
+        <div class="columns">
+          <div class="reading">
+            <section
+              id="voltar"
+              class="howto"
+              data-search="Como voltar ou trocar de aplicativo"
+              tabindex="-1"
+            >
+              <h2>Como voltar ou trocar de aplicativo</h2>
+              <ol>
+                <li>
+                  Para voltar uma tela, toque na seta ou no triângulo. Se o aparelho usa gestos, deslize da
+                  borda lateral para o centro.
+                </li>
+                <li>
+                  Para ir à tela inicial, toque no botão central ou deslize de baixo para cima, sem parar.
+                </li>
+                <li>
+                  Para ver os aplicativos recentes, toque no quadrado ou nas três linhas. Com gestos, deslize
+                  de baixo para cima e segure por um instante.
+                </li>
+                <li>Toque no aplicativo que deseja usar.</li>
+              </ol>
+              <aside class="tip">
+                <svg class="icon" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-Lightbulb" />
+                </svg>
+                <p>Para ler as notificações, deslize o dedo do alto da tela para baixo.</p>
+              </aside>
+            </section>
+            <section id="google" class="howto" data-search="Como pesquisar no Google" tabindex="-1">
+              <h2>Como pesquisar no Google</h2>
+              <ol>
+                <li>
+                  Abra o Google e digite o que procura. Experimente “oficina de artes gratuita São João de
+                  Meriti”.
+                </li>
+                <li>
+                  Toque na lupa. Observe o endereço do site e escolha uma publicação de quem organiza o curso.
+                </li>
+                <li>
+                  Confira o ano e o prazo de inscrição. Compare com o aviso mais recente antes de sair de
+                  casa.
+                </li>
+              </ol>
+              <aside class="tip">
+                <svg class="icon" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-Lightbulb" />
+                </svg>
+                <p>
+                  Em um aviso da
+                  <a
+                    href="https://meriti.rj.gov.br/inicio/elementor-20816/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Prefeitura de São João de Meriti<svg
+                      class="icon"
+                      width="15"
+                      height="15"
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                    >
+                      <use href="#i-ExternalLink" /></svg></a
+                  >, a inscrição terminava em 15 de janeiro e as aulas iam até o dia 30. Uma notícia
+                  verdadeira também pode estar desatualizada.
+                </p>
+              </aside>
+            </section>
+            <div class="quiz needs-js" data-answer="2">
+              <span class="overline">Teste o que aprendeu</span>
+              <h2 id="q-navegacao">
+                O anúncio é de uma oficina antiga. O que vale conferir antes de se inscrever?
+              </h2>
+              <div role="group" aria-labelledby="q-navegacao">
+                <button class="choice" type="button" aria-pressed="false">
+                  A cor do cartaz<svg
+                    class="icon"
+                    width="22"
+                    height="22"
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                  >
+                    <use href="#i-CircleCheck" />
+                  </svg></button
+                ><button class="choice" type="button" aria-pressed="false">
+                  Quantas pessoas compartilharam<svg
+                    class="icon"
+                    width="22"
+                    height="22"
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                  >
+                    <use href="#i-CircleCheck" />
+                  </svg></button
+                ><button class="choice" type="button" aria-pressed="false">
+                  A data e o aviso oficial mais recente<svg
+                    class="icon"
+                    width="22"
+                    height="22"
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                  >
+                    <use href="#i-CircleCheck" />
+                  </svg>
+                </button>
+              </div>
+              <div
+                class="reply"
+                role="status"
+                data-reason="Confira o período de inscrição com quem oferece o curso. A data da última aula pode ser outra."
+              ></div>
+            </div>
+            <div class="sources">
+              <h3>Para saber mais</h3>
+              <a
+                href="https://support.google.com/android/answer/9079644?hl=pt-BR"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Ajuda do Android<svg
+                  class="icon"
+                  width="15"
+                  height="15"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                >
+                  <use href="#i-ExternalLink" /></svg></a
+              ><a
+                href="https://support.google.com/websearch/answer/12395529?hl=pt-BR"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Google, resultados confiáveis<svg
+                  class="icon"
+                  width="15"
+                  height="15"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                >
+                  <use href="#i-ExternalLink" /></svg
+              ></a>
+            </div>
+          </div>
+          <aside class="visual">
+            <figure>
+              <a
+                href="assets/navegation-image.png"
+                class="zoom"
+                aria-label="Ampliar imagem. Três aparelhos com os botões de navegação destacados na parte de baixo."
+                ><img
+                  src="assets/navegation-image.png"
+                  loading="lazy"
+                  alt="Três aparelhos com os botões de navegação destacados na parte de baixo."
+                /><span
+                  ><svg class="icon" width="18" height="18" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-ZoomIn" />
+                  </svg>
+                  Ampliar</span
+                ></a
+              >
+              <figcaption>
+                Em modelos com botões, a posição de Voltar e Recentes pode variar. Outros modelos usam gestos.
+              </figcaption>
+            </figure>
+          </aside>
+        </div>
+        <div class="lessonFoot">
+          <button class="mark primary needs-js" type="button" aria-pressed="false">
+            <svg class="icon" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-Check" /></svg
+            ><span>Marcar como concluído</span>
+          </button>
+          <a class="next" href="#comunicacao"
+            >Próximo tema
+            <svg class="icon" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-ArrowRight" /></svg
+          ></a>
+        </div>
+      </article>
 
-  <button id="backToTop" class="back-to-top" type="button" aria-label="Voltar ao topo">⬆</button>
+      <article data-view id="comunicacao" class="lesson t2 wrap" aria-labelledby="title-comunicacao">
+        <div class="toolrow">
+          <a class="backlink" href="#temas"
+            ><svg class="icon" width="19" height="19" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-ArrowLeft" />
+            </svg>
+            Todos os temas</a
+          ><button type="button" class="print plain needs-js">
+            <svg class="icon" width="19" height="19" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-Printer" />
+            </svg>
+            Imprimir
+          </button>
+        </div>
+        <div class="lessonHead">
+          <svg class="art" aria-hidden="true" viewBox="0 0 80 80"><use href="#ic-comunicacao" /></svg>
+          <div>
+            <span class="overline">Tema 3 de 6</span>
+            <h1 tabindex="-1" id="title-comunicacao">WhatsApp e e-mail</h1>
+          </div>
+        </div>
+        <p class="lead">
+          Use o WhatsApp para conversar e o e-mail para enviar documentos, como um currículo para uma vaga de
+          emprego.
+        </p>
+        <div class="columns">
+          <div class="reading">
+            <section
+              id="whatsapp"
+              class="howto"
+              data-search="Como enviar um arquivo pelo WhatsApp"
+              tabindex="-1"
+            >
+              <h2>Como enviar um arquivo pelo WhatsApp</h2>
+              <ol>
+                <li>Abra a conversa e confira o nome e o número de quem vai receber a mensagem.</li>
+                <li>
+                  Toque no clipe. Para enviar uma foto, escolha Galeria. Para um PDF, escolha Documento.
+                </li>
+                <li>Escolha o arquivo, confira a prévia e toque na seta de envio.</li>
+              </ol>
+              <aside class="tip">
+                <svg class="icon" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-Lightbulb" />
+                </svg>
+                <p>
+                  Em um grupo, todos os participantes podem receber o arquivo. Evite enviar documentos
+                  pessoais.
+                </p>
+              </aside>
+            </section>
+            <section id="email" class="howto" data-search="Como enviar um currículo no Gmail" tabindex="-1">
+              <h2>Como enviar um currículo no Gmail</h2>
+              <ol>
+                <li>Abra o Gmail e toque em Escrever. No campo Para, digite o e-mail da empresa.</li>
+                <li>
+                  No assunto, escreva “Currículo para a vaga de atendente”. Depois, escreva uma mensagem
+                  curta.
+                </li>
+                <li>
+                  Toque no clipe, selecione Arquivos e escolha o currículo. Procure o nome do arquivo no
+                  rascunho.
+                </li>
+                <li>
+                  Confira o destinatário e o documento. Se anexou o arquivo errado, remova-o no X. Quando
+                  estiver tudo certo, toque em Enviar.
+                </li>
+              </ol>
+              <aside class="tip">
+                <svg class="icon" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-Lightbulb" />
+                </svg>
+                <p>
+                  Uma mensagem possível é “Olá! Gostaria de me candidatar à vaga de atendente. Envio meu
+                  currículo em anexo. Agradeço a atenção.” Termine com seu nome.
+                </p>
+              </aside>
+            </section>
+            <div class="quiz needs-js" data-answer="0">
+              <span class="overline">Teste o que aprendeu</span>
+              <h2 id="q-comunicacao">Você escreveu “em anexo” no e-mail. O que ainda precisa fazer?</h2>
+              <div role="group" aria-labelledby="q-comunicacao">
+                <button class="choice" type="button" aria-pressed="false">
+                  Adicionar o arquivo pelo clipe<svg
+                    class="icon"
+                    width="22"
+                    height="22"
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                  >
+                    <use href="#i-CircleCheck" />
+                  </svg></button
+                ><button class="choice" type="button" aria-pressed="false">
+                  Enviar uma mensagem em branco<svg
+                    class="icon"
+                    width="22"
+                    height="22"
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                  >
+                    <use href="#i-CircleCheck" />
+                  </svg></button
+                ><button class="choice" type="button" aria-pressed="false">
+                  Apagar o assunto<svg
+                    class="icon"
+                    width="22"
+                    height="22"
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                  >
+                    <use href="#i-CircleCheck" />
+                  </svg>
+                </button>
+              </div>
+              <div
+                class="reply"
+                role="status"
+                data-reason="O clipe permite escolher o documento. Veja se o nome do arquivo aparece na mensagem antes do envio."
+              ></div>
+            </div>
+            <div class="sources">
+              <h3>Para saber mais</h3>
+              <a
+                href="https://support.google.com/mail/answer/2819488?co=GENIE.Platform%3DAndroid&amp;hl=pt-BR"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Gmail, envio de mensagens no Android<svg
+                  class="icon"
+                  width="15"
+                  height="15"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                >
+                  <use href="#i-ExternalLink" /></svg></a
+              ><a
+                href="https://support.google.com/mail/answer/6584?co=GENIE.Platform%3DAndroid&amp;hl=pt-BR"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Gmail, anexos no Android<svg
+                  class="icon"
+                  width="15"
+                  height="15"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                >
+                  <use href="#i-ExternalLink" /></svg
+              ></a>
+            </div>
+          </div>
+          <aside class="visual">
+            <figure>
+              <a
+                href="assets/inicial-screen-whatsapp.webp"
+                class="zoom"
+                aria-label="Ampliar imagem. As setas indicam o clipe de anexar e a opção Documento no WhatsApp."
+                ><img
+                  src="assets/inicial-screen-whatsapp.webp"
+                  loading="lazy"
+                  alt="As setas indicam o clipe de anexar e a opção Documento no WhatsApp."
+                /><span
+                  ><svg class="icon" width="18" height="18" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-ZoomIn" />
+                  </svg>
+                  Ampliar</span
+                ></a
+              >
+              <figcaption>
+                O clipe abre as opções de anexo. O desenho e a posição podem mudar de acordo com a versão.
+              </figcaption>
+            </figure>
+          </aside>
+        </div>
+        <div class="lessonFoot">
+          <button class="mark primary needs-js" type="button" aria-pressed="false">
+            <svg class="icon" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-Check" /></svg
+            ><span>Marcar como concluído</span>
+          </button>
+          <a class="next" href="#organizacao"
+            >Próximo tema
+            <svg class="icon" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-ArrowRight" /></svg
+          ></a>
+        </div>
+      </article>
 
-  <script src="js/main.js"></script>
-</body>
+      <article data-view id="organizacao" class="lesson t3 wrap" aria-labelledby="title-organizacao">
+        <div class="toolrow">
+          <a class="backlink" href="#temas"
+            ><svg class="icon" width="19" height="19" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-ArrowLeft" />
+            </svg>
+            Todos os temas</a
+          ><button type="button" class="print plain needs-js">
+            <svg class="icon" width="19" height="19" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-Printer" />
+            </svg>
+            Imprimir
+          </button>
+        </div>
+        <div class="lessonHead">
+          <svg class="art" aria-hidden="true" viewBox="0 0 80 80"><use href="#ic-organizacao" /></svg>
+          <div>
+            <span class="overline">Tema 4 de 6</span>
+            <h1 tabindex="-1" id="title-organizacao">Arquivos e pastas</h1>
+          </div>
+        </div>
+        <p class="lead">
+          Quando você baixa uma conta ou um comprovante, o celular salva uma cópia. Veja como encontrar esse
+          arquivo e guardá-lo em uma pasta fácil de lembrar.
+        </p>
+        <div class="columns">
+          <div class="reading">
+            <section
+              id="downloads"
+              class="howto"
+              data-search="Onde encontrar um arquivo baixado"
+              tabindex="-1"
+            >
+              <h2>Onde encontrar um arquivo baixado</h2>
+              <ol>
+                <li>Abra o aplicativo Arquivos. Procure a categoria Downloads ou a lista Recentes.</li>
+                <li>
+                  Se não encontrar o arquivo, use a lupa e digite parte do nome. Você também pode buscar por
+                  “pdf”.
+                </li>
+                <li>
+                  Toque no arquivo para conferir o conteúdo. Se veio pelo WhatsApp, procure também na conversa
+                  original.
+                </li>
+              </ol>
+              <aside class="tip">
+                <svg class="icon" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-Lightbulb" />
+                </svg>
+                <p>
+                  Alguns aparelhos guardam documentos recebidos na pasta WhatsApp/Media/WhatsApp Documents. O
+                  caminho varia.
+                </p>
+              </aside>
+            </section>
+            <section id="pastas" class="howto" data-search="Como organizar os documentos" tabindex="-1">
+              <h2>Como organizar os documentos</h2>
+              <ol>
+                <li>Em Arquivos, abra o armazenamento interno e entre em Documentos.</li>
+                <li>
+                  Toque no menu de três pontos e procure Nova pasta. Dê um nome, como “Trabalho” ou
+                  “Comprovantes”.
+                </li>
+                <li>
+                  Mantenha o arquivo pressionado, escolha Mover para e selecione a pasta que criou. Confirme a
+                  mudança.
+                </li>
+              </ol>
+              <aside class="tip">
+                <svg class="icon" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-Lightbulb" />
+                </svg>
+                <p>
+                  Antes de apagar fotos ou arquivos repetidos, confira se tem outra cópia. Um backup é uma
+                  cópia de segurança em outro local.
+                </p>
+              </aside>
+            </section>
+            <div class="quiz needs-js" data-answer="1">
+              <span class="overline">Teste o que aprendeu</span>
+              <h2 id="q-organizacao">Você baixou um boleto pelo navegador. Onde procura primeiro?</h2>
+              <div role="group" aria-labelledby="q-organizacao">
+                <button class="choice" type="button" aria-pressed="false">
+                  Contatos<svg class="icon" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-CircleCheck" />
+                  </svg></button
+                ><button class="choice" type="button" aria-pressed="false">
+                  Downloads<svg class="icon" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-CircleCheck" />
+                  </svg></button
+                ><button class="choice" type="button" aria-pressed="false">
+                  Alarme<svg class="icon" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-CircleCheck" />
+                  </svg>
+                </button>
+              </div>
+              <div
+                class="reply"
+                role="status"
+                data-reason="A pasta Downloads reúne os arquivos que você baixou pelo navegador."
+              ></div>
+            </div>
+            <div class="sources">
+              <h3>Para saber mais</h3>
+              <a
+                href="https://support.google.com/android/answer/9110661?hl=pt-BR"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Ajuda do Android sobre arquivos<svg
+                  class="icon"
+                  width="15"
+                  height="15"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                >
+                  <use href="#i-ExternalLink" /></svg></a
+              ><a href="https://cartilha.cert.br/dicas-rapidas/" target="_blank" rel="noopener noreferrer"
+                >CERT.br, Dicas rápidas<svg
+                  class="icon"
+                  width="15"
+                  height="15"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                >
+                  <use href="#i-ExternalLink" /></svg
+              ></a>
+            </div>
+          </div>
+          <aside class="visual">
+            <figure>
+              <a
+                href="assets/download-pasts.avif"
+                class="zoom"
+                aria-label="Ampliar imagem. Tela do celular com o aplicativo Files e suas categorias de documentos e downloads."
+                ><img
+                  src="assets/download-pasts.avif"
+                  loading="lazy"
+                  alt="Tela do celular com o aplicativo Files e suas categorias de documentos e downloads."
+                /><span
+                  ><svg class="icon" width="18" height="18" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-ZoomIn" />
+                  </svg>
+                  Ampliar</span
+                ></a
+              >
+              <figcaption>
+                O aplicativo pode aparecer como Arquivos, Files ou Meus Arquivos. A imagem mostra um exemplo.
+              </figcaption>
+            </figure>
+          </aside>
+        </div>
+        <div class="lessonFoot">
+          <button class="mark primary needs-js" type="button" aria-pressed="false">
+            <svg class="icon" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-Check" /></svg
+            ><span>Marcar como concluído</span>
+          </button>
+          <a class="next" href="#seguranca"
+            >Próximo tema
+            <svg class="icon" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-ArrowRight" /></svg
+          ></a>
+        </div>
+      </article>
+
+      <article data-view id="seguranca" class="lesson t4 wrap" aria-labelledby="title-seguranca">
+        <div class="toolrow">
+          <a class="backlink" href="#temas"
+            ><svg class="icon" width="19" height="19" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-ArrowLeft" />
+            </svg>
+            Todos os temas</a
+          ><button type="button" class="print plain needs-js">
+            <svg class="icon" width="19" height="19" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-Printer" />
+            </svg>
+            Imprimir
+          </button>
+        </div>
+        <div class="lessonHead">
+          <svg class="art" aria-hidden="true" viewBox="0 0 80 80"><use href="#ic-seguranca" /></svg>
+          <div>
+            <span class="overline">Tema 5 de 6</span>
+            <h1 tabindex="-1" id="title-seguranca">Segurança digital</h1>
+          </div>
+        </div>
+        <p class="lead">
+          Um pedido urgente merece uma pausa. Confirme quem está falando com você antes de enviar dinheiro,
+          abrir um link ou compartilhar dados.
+        </p>
+        <div class="columns">
+          <div class="reading">
+            <section id="pix" class="howto" data-search="O que fazer se pedirem um Pix urgente" tabindex="-1">
+              <h2>O que fazer se pedirem um Pix urgente</h2>
+              <ol>
+                <li>
+                  Se a mensagem disser “Troquei de número, faz um Pix agora?”, não pague nem abra links
+                  recebidos.
+                </li>
+                <li>
+                  Ligue para o contato que já estava na sua agenda. A foto do perfil pode ter sido copiada.
+                </li>
+                <li>
+                  Antes de pagar, confirme o valor e o nome de quem vai receber. Se você está vendendo algo,
+                  confira o depósito no extrato do seu banco.
+                </li>
+                <li>
+                  Se já pagou e percebeu o golpe, conteste o Pix imediatamente pelo aplicativo do banco.
+                  Guarde as mensagens e registre um boletim de ocorrência.
+                </li>
+              </ol>
+              <aside class="tip">
+                <svg class="icon" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-Lightbulb" />
+                </svg>
+                <p>
+                  O banco analisa o pedido. A devolução não é garantida. Consulte as
+                  <a
+                    href="https://www.bcb.gov.br/meubc/faqs/p/vitima-fez-um-pix-e-caiu-em-um-golpe"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >orientações do Banco Central<svg
+                      class="icon"
+                      width="15"
+                      height="15"
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                    >
+                      <use href="#i-ExternalLink" /></svg></a
+                  >.
+                </p>
+              </aside>
+            </section>
+            <section
+              id="senhas"
+              class="howto"
+              data-search="Como gerar e guardar uma senha forte"
+              tabindex="-1"
+            >
+              <h2>Como gerar e guardar uma senha forte</h2>
+              <ol>
+                <li>Use uma senha longa e diferente para cada conta. Evite nomes e datas de nascimento.</li>
+                <li>
+                  Abra o gerador do
+                  <a
+                    href="https://bitwarden.com/pt-br/password-generator/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Bitwarden<svg class="icon" width="15" height="15" aria-hidden="true" viewBox="0 0 24 24">
+                      <use href="#i-ExternalLink" /></svg
+                  ></a>
+                  ou da
+                  <a
+                    href="https://www.avast.com/pt-br/random-password-generator"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Avast<svg class="icon" width="15" height="15" aria-hidden="true" viewBox="0 0 24 24">
+                      <use href="#i-ExternalLink" /></svg></a
+                  >. No Bitwarden, escolha Senha, ajuste para 16 caracteres ou mais, se o serviço permitir, e
+                  toque em Regenerar senha.
+                </li>
+                <li>
+                  Guarde a combinação em um gerenciador de senhas. Para trocar a senha de verdade, salve a
+                  alteração nas configurações da própria conta.
+                </li>
+                <li>
+                  Ative a verificação em duas etapas quando estiver disponível. Nunca repasse códigos de
+                  acesso a outra pessoa.
+                </li>
+              </ol>
+              <aside class="tip">
+                <svg class="icon" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-Lightbulb" />
+                </svg>
+                <p>
+                  O gerador não precisa da sua senha atual. Faça isso em particular e nunca use uma combinação
+                  que ficou visível numa demonstração.
+                </p>
+              </aside>
+            </section>
+            <section
+              id="privacidade"
+              class="howto"
+              data-search="Como revisar a segurança do Android"
+              tabindex="-1"
+            >
+              <h2>Como revisar a segurança do Android</h2>
+              <ol>
+                <li>
+                  Abra Configurações e procure “bloqueio de tela”. Defina um PIN que só você conheça ou
+                  configure a biometria.
+                </li>
+                <li>
+                  Entre em Aplicativos, escolha um app e toque em Permissões. Libere apenas os acessos
+                  necessários para a função que você usa.
+                </li>
+                <li>
+                  Mantenha os aplicativos e o sistema atualizados. Use a loja oficial do aparelho para
+                  instalar aplicativos.
+                </li>
+              </ol>
+              <aside class="tip">
+                <svg class="icon" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-Lightbulb" />
+                </svg>
+                <p>
+                  Um app de câmera pode precisar da câmera. Se um app pedir acesso sem um motivo claro, negue
+                  e verifique para que ele serve.
+                </p>
+              </aside>
+            </section>
+            <div class="quiz needs-js" data-answer="2">
+              <span class="overline">Teste o que aprendeu</span>
+              <h2 id="q-seguranca">
+                Uma pessoa diz que mudou de número e pede dinheiro com urgência. Como confirmar?
+              </h2>
+              <div role="group" aria-labelledby="q-seguranca">
+                <button class="choice" type="button" aria-pressed="false">
+                  Perguntar se é ela na mesma conversa<svg
+                    class="icon"
+                    width="22"
+                    height="22"
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                  >
+                    <use href="#i-CircleCheck" />
+                  </svg></button
+                ><button class="choice" type="button" aria-pressed="false">
+                  Confiar na foto do perfil<svg
+                    class="icon"
+                    width="22"
+                    height="22"
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                  >
+                    <use href="#i-CircleCheck" />
+                  </svg></button
+                ><button class="choice" type="button" aria-pressed="false">
+                  Ligar para o número que você já conhecia<svg
+                    class="icon"
+                    width="22"
+                    height="22"
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                  >
+                    <use href="#i-CircleCheck" />
+                  </svg>
+                </button>
+              </div>
+              <div
+                class="reply"
+                role="status"
+                data-reason="A ligação para o contato antigo ajuda a confirmar a identidade por outro caminho. Espere até ter certeza."
+              ></div>
+            </div>
+            <div class="sources">
+              <h3>Para saber mais</h3>
+              <a
+                href="https://www.bcb.gov.br/estabilidadefinanceira/pix-seguranca"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Banco Central, Segurança no Pix<svg
+                  class="icon"
+                  width="15"
+                  height="15"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                >
+                  <use href="#i-ExternalLink" /></svg></a
+              ><a href="https://cartilha.cert.br/dicas-rapidas/" target="_blank" rel="noopener noreferrer"
+                >CERT.br, Dicas rápidas<svg
+                  class="icon"
+                  width="15"
+                  height="15"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                >
+                  <use href="#i-ExternalLink" /></svg></a
+              ><a
+                href="https://support.google.com/android/answer/9431959?hl=pt-BR"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Permissões de aplicativos<svg
+                  class="icon"
+                  width="15"
+                  height="15"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                >
+                  <use href="#i-ExternalLink" /></svg
+              ></a>
+            </div>
+          </div>
+          <aside class="visual">
+            <figure>
+              <a
+                href="assets/permission-guide-image.png"
+                class="zoom"
+                aria-label="Ampliar imagem. Nas configurações de um aplicativo, o menu Permissões mostra os acessos à câmera, aos contatos e ao microfone."
+                ><img
+                  src="assets/permission-guide-image.png"
+                  loading="lazy"
+                  alt="Nas configurações de um aplicativo, o menu Permissões mostra os acessos à câmera, aos contatos e ao microfone."
+                /><span
+                  ><svg class="icon" width="18" height="18" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-ZoomIn" />
+                  </svg>
+                  Ampliar</span
+                ></a
+              >
+              <figcaption>Na tela de permissões, revise quais recursos cada aplicativo pode usar.</figcaption>
+            </figure>
+          </aside>
+        </div>
+        <div class="lessonFoot">
+          <button class="mark primary needs-js" type="button" aria-pressed="false">
+            <svg class="icon" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-Check" /></svg
+            ><span>Marcar como concluído</span>
+          </button>
+          <a class="next" href="#servicos"
+            >Próximo tema
+            <svg class="icon" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-ArrowRight" /></svg
+          ></a>
+        </div>
+      </article>
+
+      <article data-view id="servicos" class="lesson t5 wrap" aria-labelledby="title-servicos">
+        <div class="toolrow">
+          <a class="backlink" href="#temas"
+            ><svg class="icon" width="19" height="19" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-ArrowLeft" />
+            </svg>
+            Todos os temas</a
+          ><button type="button" class="print plain needs-js">
+            <svg class="icon" width="19" height="19" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-Printer" />
+            </svg>
+            Imprimir
+          </button>
+        </div>
+        <div class="lessonHead">
+          <svg class="art" aria-hidden="true" viewBox="0 0 80 80"><use href="#ic-servicos" /></svg>
+          <div>
+            <span class="overline">Tema 6 de 6</span>
+            <h1 tabindex="-1" id="title-servicos">Serviços digitais</h1>
+          </div>
+        </div>
+        <p class="lead">
+          O portal gov.br reúne serviços públicos. Você pode ler as instruções e saber se há algum custo antes
+          de entrar na sua conta.
+        </p>
+        <div class="columns">
+          <div class="reading">
+            <section
+              id="carteira"
+              class="howto"
+              data-search="Como consultar a Carteira de Trabalho"
+              tabindex="-1"
+            >
+              <h2>Como consultar a Carteira de Trabalho</h2>
+              <ol>
+                <li>
+                  Digite www.gov.br no navegador ou abra o
+                  <a href="https://www.gov.br/pt-br" target="_blank" rel="noopener noreferrer"
+                    >Portal gov.br<svg
+                      class="icon"
+                      width="15"
+                      height="15"
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                    >
+                      <use href="#i-ExternalLink" /></svg></a
+                  >. Na busca, escreva “Carteira de Trabalho”.
+                </li>
+                <li>
+                  Abra a página
+                  <a
+                    href="https://www.gov.br/pt-br/servicos/obter-a-carteira-de-trabalho"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Obter a Carteira de Trabalho<svg
+                      class="icon"
+                      width="15"
+                      height="15"
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                    >
+                      <use href="#i-ExternalLink" /></svg
+                  ></a>
+                  e leia as orientações. O serviço é gratuito.
+                </li>
+                <li>
+                  Toque em Iniciar e siga as instruções de acesso em particular. Em um computador
+                  compartilhado, não salve a senha e escolha Sair ao terminar.
+                </li>
+              </ol>
+              <aside class="tip">
+                <svg class="icon" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-Lightbulb" />
+                </svg>
+                <p>
+                  Se alguém pedir um Pix para liberar a Carteira de Trabalho Digital, não pague. Confirme a
+                  informação diretamente no portal.
+                </p>
+              </aside>
+            </section>
+            <section id="acesso" class="howto" data-search="Como recuperar o acesso ao gov.br" tabindex="-1">
+              <h2>Como recuperar o acesso ao gov.br</h2>
+              <ol>
+                <li>Na tela oficial de entrada, digite o CPF e toque em Continuar.</li>
+                <li>
+                  Escolha Esqueci minha senha e siga um dos métodos oferecidos para confirmar sua identidade.
+                </li>
+                <li>
+                  Em contas prata ou ouro, ative a verificação em duas etapas no aplicativo gov.br, em
+                  Segurança da conta.
+                </li>
+              </ol>
+              <aside class="tip">
+                <svg class="icon" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-Lightbulb" />
+                </svg>
+                <p>
+                  O próprio aplicativo gov.br gera o código da segunda etapa. Não informe esse código pelo
+                  telefone ou por mensagem.
+                </p>
+              </aside>
+            </section>
+            <section
+              id="vacinas"
+              class="howto"
+              data-search="Onde consultar vacinas registradas no SUS"
+              tabindex="-1"
+            >
+              <h2>Onde consultar vacinas registradas no SUS</h2>
+              <ol>
+                <li>
+                  Acesse a página da
+                  <a
+                    href="https://www.gov.br/pt-br/servicos/visualizar-vacinas-aplicadas-registradas-no-sus?id=9095&amp;origem=servico"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >carteira de vacinação do SUS<svg
+                      class="icon"
+                      width="15"
+                      height="15"
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                    >
+                      <use href="#i-ExternalLink" /></svg
+                  ></a>
+                  e siga a orientação para abrir o Meu SUS Digital.
+                </li>
+                <li>
+                  Entre com sua conta gov.br e procure a opção Vacinas para conferir os registros disponíveis.
+                </li>
+              </ol>
+              <aside class="tip">
+                <svg class="icon" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-Lightbulb" />
+                </svg>
+                <p>
+                  Se precisar de ajuda, peça que alguém leia as instruções com você. Digite seus dados sem
+                  mostrar a senha.
+                </p>
+              </aside>
+            </section>
+            <div class="quiz needs-js" data-answer="0">
+              <span class="overline">Teste o que aprendeu</span>
+              <h2 id="q-servicos">
+                Chegou uma cobrança por Pix para liberar a Carteira de Trabalho Digital. O que fazer?
+              </h2>
+              <div role="group" aria-labelledby="q-servicos">
+                <button class="choice" type="button" aria-pressed="false">
+                  Ignorar a cobrança e conferir no gov.br<svg
+                    class="icon"
+                    width="22"
+                    height="22"
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                  >
+                    <use href="#i-CircleCheck" />
+                  </svg></button
+                ><button class="choice" type="button" aria-pressed="false">
+                  Pagar para não perder o prazo<svg
+                    class="icon"
+                    width="22"
+                    height="22"
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                  >
+                    <use href="#i-CircleCheck" />
+                  </svg></button
+                ><button class="choice" type="button" aria-pressed="false">
+                  Enviar a senha para quem mandou o aviso<svg
+                    class="icon"
+                    width="22"
+                    height="22"
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                  >
+                    <use href="#i-CircleCheck" />
+                  </svg>
+                </button>
+              </div>
+              <div
+                class="reply"
+                role="status"
+                data-reason="O serviço de obtenção da Carteira de Trabalho é gratuito. Procure o endereço oficial."
+              ></div>
+            </div>
+            <div class="sources">
+              <h3>Para saber mais</h3>
+              <a
+                href="https://acesso.gov.br/faq/_perguntasdafaq/formarrecuperarconta.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Gov.br, recuperação de senha<svg
+                  class="icon"
+                  width="15"
+                  height="15"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                >
+                  <use href="#i-ExternalLink" /></svg></a
+              ><a
+                href="https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/ativar-a-verificacao-em-duas-etapas"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Governo Digital, verificação em duas etapas<svg
+                  class="icon"
+                  width="15"
+                  height="15"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                >
+                  <use href="#i-ExternalLink" /></svg
+              ></a>
+            </div>
+          </div>
+          <aside class="visual">
+            <figure>
+              <a
+                href="assets/inicial-screen-gov.jpg"
+                class="zoom"
+                aria-label="Ampliar imagem. Página de acesso ao gov.br com campos para entrar na conta e recuperar a senha."
+                ><img
+                  src="assets/inicial-screen-gov.jpg"
+                  loading="lazy"
+                  alt="Página de acesso ao gov.br com campos para entrar na conta e recuperar a senha."
+                /><span
+                  ><svg class="icon" width="18" height="18" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-ZoomIn" />
+                  </svg>
+                  Ampliar</span
+                ></a
+              >
+              <figcaption>
+                Este é um exemplo de uma versão da tela de acesso. Use o endereço oficial para entrar.
+              </figcaption>
+            </figure>
+          </aside>
+        </div>
+        <div class="lessonFoot">
+          <button class="mark primary needs-js" type="button" aria-pressed="false">
+            <svg class="icon" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-Check" /></svg
+            ><span>Marcar como concluído</span>
+          </button>
+          <a class="next" href="#temas"
+            >Voltar aos temas
+            <svg class="icon" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-ArrowRight" /></svg
+          ></a>
+        </div>
+      </article>
+      <article data-view class="wrap document" id="glossario">
+        <div class="toolrow">
+          <a class="backlink" href="#temas"
+            ><svg class="icon" width="19" height="19" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-ArrowLeft" />
+            </svg>
+            Todos os temas</a
+          ><button type="button" class="print plain needs-js">
+            <svg class="icon" width="19" height="19" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-Printer" />
+            </svg>
+            Imprimir
+          </button>
+        </div>
+        <h1 tabindex="-1">Glossário</h1>
+        <p class="lead">Entenda as palavras que aparecem no celular e na internet.</p>
+        <label class="termSearch needs-js"
+          ><svg class="icon" width="22" height="22" aria-hidden="true" viewBox="0 0 24 24">
+            <use href="#i-Search" /></svg
+          ><input
+            id="term"
+            type="search"
+            aria-label="Procurar no glossário"
+            placeholder="Buscar palavra ou significado"
+        /></label>
+        <p role="status" id="termStatus"></p>
+        <dl>
+          <div id="termo-0" tabindex="-1" data-search="Android">
+            <dt>Android</dt>
+            <dd>Sistema que organiza as funções e os aplicativos de muitos celulares.</dd>
+          </div>
+          <div id="termo-1" tabindex="-1" data-search="Anexo">
+            <dt>Anexo</dt>
+            <dd>Arquivo enviado junto com uma mensagem. Pode ser uma foto ou um currículo.</dd>
+          </div>
+          <div id="termo-2" tabindex="-1" data-search="Aplicativo (app)">
+            <dt>Aplicativo (app)</dt>
+            <dd>
+              Programa que você abre no celular para realizar uma tarefa, como conversar ou tirar fotos.
+            </dd>
+          </div>
+          <div id="termo-3" tabindex="-1" data-search="Backup">
+            <dt>Backup</dt>
+            <dd>Cópia de segurança de um arquivo, guardada em outro lugar.</dd>
+          </div>
+          <div id="termo-4" tabindex="-1" data-search="Biometria">
+            <dt>Biometria</dt>
+            <dd>Forma de reconhecer uma pessoa pela impressão digital ou pelo rosto.</dd>
+          </div>
+          <div id="termo-5" tabindex="-1" data-search="Download">
+            <dt>Download</dt>
+            <dd>
+              Cópia de um arquivo da internet para o seu aparelho. Também é o nome da pasta onde costumam
+              ficar os arquivos baixados.
+            </dd>
+          </div>
+          <div id="termo-6" tabindex="-1" data-search="Ícone">
+            <dt>Ícone</dt>
+            <dd>Pequeno desenho que representa um aplicativo, uma ação ou um arquivo.</dd>
+          </div>
+          <div id="termo-7" tabindex="-1" data-search="Link">
+            <dt>Link</dt>
+            <dd>Endereço que abre uma página ou um arquivo quando você toca nele.</dd>
+          </div>
+          <div id="termo-8" tabindex="-1" data-search="Navegador">
+            <dt>Navegador</dt>
+            <dd>Aplicativo usado para abrir sites, como o Chrome e o Firefox.</dd>
+          </div>
+          <div id="termo-9" tabindex="-1" data-search="PDF">
+            <dt>PDF</dt>
+            <dd>Formato de arquivo usado para documentos, como contas, apostilas e currículos.</dd>
+          </div>
+          <div id="termo-10" tabindex="-1" data-search="Phishing">
+            <dt>Phishing</dt>
+            <dd>
+              Golpe em que alguém se passa por uma pessoa ou empresa para tentar obter dados, senhas ou
+              dinheiro.
+            </dd>
+          </div>
+          <div id="termo-11" tabindex="-1" data-search="PIN">
+            <dt>PIN</dt>
+            <dd>Código numérico que você usa para desbloquear o celular ou proteger uma conta.</dd>
+          </div>
+          <div id="termo-12" tabindex="-1" data-search="Pix">
+            <dt>Pix</dt>
+            <dd>Forma de transferir ou receber dinheiro pela conta bancária ou de pagamento.</dd>
+          </div>
+          <div id="termo-13" tabindex="-1" data-search="QR Code">
+            <dt>QR Code</dt>
+            <dd>
+              Imagem com quadradinhos que a câmera do celular pode ler. Confira o endereço antes de abrir.
+            </dd>
+          </div>
+          <div id="termo-14" tabindex="-1" data-search="Verificação em duas etapas">
+            <dt>Verificação em duas etapas</dt>
+            <dd>
+              Proteção que pede uma segunda confirmação para entrar na conta, como um código gerado pelo
+              aplicativo.
+            </dd>
+          </div>
+          <div id="termo-15" tabindex="-1" data-search="Wi-Fi">
+            <dt>Wi-Fi</dt>
+            <dd>Rede sem fio que conecta o celular a um roteador e pode dar acesso à internet.</dd>
+          </div>
+        </dl>
+      </article>
+      <article data-view id="introducao" class="wrap document">
+        <div class="toolrow">
+          <a class="backlink" href="#temas"
+            ><svg class="icon" width="19" height="19" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-ArrowLeft" />
+            </svg>
+            Todos os temas</a
+          ><button type="button" class="print plain needs-js">
+            <svg class="icon" width="19" height="19" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-Printer" />
+            </svg>
+            Imprimir
+          </button>
+        </div>
+        <h1 tabindex="-1">Sobre o projeto</h1>
+        <p class="lead">
+          O projeto Capacitação Digital para Todos ajuda jovens e adultos de São João de Meriti (RJ) a usar o
+          celular com autonomia.
+        </p>
+        <p>
+          Este guia gratuito faz parte do projeto de extensão de Luan Magalhães, estudante de Análise e
+          Desenvolvimento de Sistemas da UNINTER, em 2026. Você pode acompanhar a aula pelo Google Meet ou
+          estudar por conta própria, no seu ritmo.
+        </p>
+        <section id="objetivos" data-search="Objetivos da capacitação" tabindex="-1">
+          <h2>Objetivos da capacitação</h2>
+          <p>
+            Ao longo de seis temas, você aprende a usar o Android, enviar mensagens e documentos, encontrar
+            arquivos, reconhecer golpes e acessar serviços públicos. Em cada tema, há uma pergunta para
+            praticar sem expor seus dados.
+          </p>
+        </section>
+        <section id="ods" data-search="ODS 4 e educação de qualidade" tabindex="-1">
+          <h2>Educação de qualidade</h2>
+          <p>
+            O projeto contribui para o
+            <a href="https://brasil.un.org/pt-br/sdgs/4" target="_blank" rel="noopener noreferrer"
+              >ODS 4 da ONU<svg class="icon" width="15" height="15" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#i-ExternalLink" /></svg></a
+            >, o Objetivo de Desenvolvimento Sustentável dedicado à educação de qualidade. O material é aberto
+            e permite repetir cada atividade sempre que necessário.
+          </p>
+        </section>
+        <section
+          id="evidencias"
+          class="feedback"
+          data-search="Avaliação e evidências da capacitação"
+          tabindex="-1"
+        >
+          <div>
+            <h2>Como foi a sua experiência?</h2>
+            <p>
+              Se quiser avaliar a capacitação, grave um áudio de 2 a 5 minutos. Conte o que conseguiu fazer
+              por conta própria e em qual passo ainda sente dificuldade.
+            </p>
+            <p>
+              Use o QR Code ou abra a pasta do projeto no Google Drive. Confira quem tem acesso à pasta antes
+              de compartilhar. Não inclua dados pessoais, senhas ou documentos.
+            </p>
+            <a
+              href="https://drive.google.com/drive/folders/1lhJTjnLADFwRDxxqSbegcLufNvAEkIGw?usp=drive_link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Abrir pasta de avaliação<svg
+                class="icon"
+                width="15"
+                height="15"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+              >
+                <use href="#i-ExternalLink" /></svg
+            ></a>
+          </div>
+          <img
+            alt="QR Code da pasta de avaliação do projeto no Google Drive"
+            src="assets/qrcode.png"
+            loading="lazy"
+            width="205"
+            height="205"
+          />
+        </section>
+        <section id="conclusao" data-search="Considerações finais" tabindex="-1">
+          <h2>Como continuar praticando</h2>
+          <p>
+            Escolha uma tarefa pequena, como encontrar um arquivo ou enviar uma foto para o próprio e-mail.
+            Volte ao guia quando precisar. As marcações de conclusão ficam apenas neste navegador, quando o
+            armazenamento está disponível.
+          </p>
+          <a href="#temas"
+            >Escolher um tema
+            <svg class="icon" width="18" height="18" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-ArrowRight" /></svg
+          ></a>
+        </section>
+      </article>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div>
+          <a class="logo" href="#topo" aria-label="Guia Digital, página inicial"
+            ><img src="assets/marca.svg" width="44" height="42" alt="" />Guia<span>Digital</span></a
+          >
+          <p>Projeto de extensão da UNINTER<br />Luan Magalhães, São João de Meriti (RJ), 2026</p>
+        </div>
+        <div class="footlinks">
+          <a href="#introducao">Sobre o projeto</a><a href="#evidencias">Avalie o guia</a
+          ><a href="#glossario">Glossário</a
+          ><button class="plain needs-js" id="printAll" type="button">
+            <svg class="icon" width="18" height="18" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-Printer" />
+            </svg>
+            Imprimir guia
+          </button>
+        </div>
+      </div>
+    </footer>
+    <button class="up needs-js" type="button" id="backToTop" hidden aria-label="Voltar ao topo">
+      <svg class="icon" width="23" height="23" aria-hidden="true" viewBox="0 0 24 24">
+        <use href="#i-ArrowUp" />
+      </svg>
+    </button>
+    <dialog id="imageView" aria-label="Imagem ampliada">
+      <button id="closeImage" type="button" aria-label="Fechar imagem">
+        <svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
+          <use href="#i-X" />
+        </svg></button
+      ><img alt="" src="assets/marca.svg" />
+    </dialog>
+    <div id="status" class="sr" role="status"></div>
+  </body>
 </html>
