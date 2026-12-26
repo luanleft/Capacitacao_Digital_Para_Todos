@@ -4,7 +4,7 @@ Guia gratuito para jovens e adultos de São João de Meriti (RJ) que estão apre
 
 **[Acessar o guia](https://luanleft.github.io/Capacitacao_Digital_Para_Todos/)**
 
-Projeto de extensão de Luan Magalhães, estudante de Análise e Desenvolvimento de Sistemas da UNINTER. Contribui para os Objetivos de Desenvolvimento Sustentável da ONU [4, Educação de qualidade](https://brasil.un.org/pt-br/sdgs/4), e 10, Redução das desigualdades.
+Sou Luan Magalhães, estudante de Análise e Desenvolvimento de Sistemas da UNINTER, e desenvolvi este guia como meu projeto de extensão. Ele contribui para os Objetivos de Desenvolvimento Sustentável da ONU [4, Educação de qualidade](https://brasil.un.org/pt-br/sdgs/4), e 10, Redução das desigualdades.
 
 ## Como usar
 
